@@ -1,4 +1,4 @@
-Welcome to the Swansea-University-CS-chatbot wiki!
+Welcome to the Digital-Aristotle wiki!
 
 The purpose of this chatbot is to augment studying and revision for Computer Science students at Swansea University.
 
